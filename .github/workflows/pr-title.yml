@@ -4,9 +4,10 @@ name: PR Title
 # conventional-commit type decides the release labels (see .github/release-drafter.yml).
 # This check keeps titles in that format; it is a required status check for main.
 on:
-  # pull_request_target so pull requests from forks are checked too. Safe here: the job only
-  # reads the title through the API and never checks out code from the pull request.
-  pull_request_target:
+  # pull_request, not pull_request_target: GitHub blocks pull_request_target in public
+  # repositories by default since 2026-12-02 (every run ended as startup_failure). Reading the
+  # title needs no write access, so the read-only token that fork pull requests get is enough.
+  pull_request:
     types: [ opened, reopened, edited, synchronize ]
 
 permissions:
