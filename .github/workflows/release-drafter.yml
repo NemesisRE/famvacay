@@ -6,9 +6,9 @@ name: Release Drafter
 on:
   push:
     branches: [ "main" ]
-  # pull_request_target so pull requests from forks can be labelled too. Safe here: the job
-  # never checks out or runs code from the pull request, it only reads its title and body.
-  pull_request_target:
+  # pull_request, not pull_request_target: GitHub blocks pull_request_target in public
+  # repositories by default since 2026-12-02 (every run ended as startup_failure).
+  pull_request:
     types: [ opened, reopened, synchronize, edited ]
 
 permissions:
@@ -31,10 +31,13 @@ jobs:
 
   autolabel:
     name: Label Pull Request
-    if: github.event_name == 'pull_request_target'
+    if: github.event_name == 'pull_request'
     runs-on: ubuntu-latest
     permissions:
       pull-requests: write
     steps:
       - name: Apply Labels from Title
+        # Pull requests from forks only get a read-only token here, so labelling them fails;
+        # a maintainer labels those by hand instead of the run turning red.
+        continue-on-error: true
         uses: release-drafter/release-drafter/autolabeler@d1a19e60e81a7e650d00a7de9277f87e439117ea # v7.11.0
