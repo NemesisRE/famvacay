@@ -45,7 +45,7 @@
     "bcryptjs": "^3.0.3",
     "clsx": "^2.1.1",
     "date-fns": "^4.4.0",
-    "date-holidays": "^3.38.0",
+    "date-holidays": "^4.0.0",
     "geolib": "^4.0.0",
     "i18n-iso-countries": "^7.14.0",
     "ioredis": "^6.0.0",

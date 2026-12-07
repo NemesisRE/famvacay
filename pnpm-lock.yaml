@@ -216,8 +216,8 @@ importers:
         specifier: ^4.4.0
         version: 4.4.0
       date-holidays:
-        specifier: ^3.38.0
-        version: 3.40.1
+        specifier: ^4.0.0
+        version: 4.0.1
       geolib:
         specifier: ^4.0.0
         version: 4.0.2
@@ -1928,9 +1928,9 @@ packages:
   cacheable@2.5.0:
     resolution: {integrity: sha512-60cyAOytib/OzBw1JNSoSV/boK1AtHryDIjvVBk7XbN4ugfkM3+Sry7fEjNgPMGgOjuaZPAp8ruZ0Cxafwyq9g==}
 
-  caldate@2.1.0:
-    resolution: {integrity: sha512-RtO0e0m5Qk36Qqd038V1qn6f8esmbmK16fYlGj9wlack3CD1VGzFJ7B4HacVOprbPkyCR+P3JHnlTYGoMpJUVQ==}
-    engines: {node: '>=12.0.0'}
+  caldate@3.0.0:
+    resolution: {integrity: sha512-qzVFStlZEohBEJ0NEgX79iRAk2vm25ZsbHM/KJLD35sXmEEG/O4HahJTD8/EJdwBcomT3bfsJ7RLLAPJsUiYNQ==}
+    engines: {node: '>=26.0.0'}
 
   call-bind-apply-helpers@1.0.2:
     resolution: {integrity: sha512-Sp1ablJ0ivDkSzjcaJdxEunN5/XvksFJ2sMBFfq6x0ryhQV/2b/KwFe21cMpmHtPOSij8K99/wSfoEuTObmuMQ==}
@@ -2055,9 +2055,9 @@ packages:
     resolution: {integrity: sha512-A/+Bo0lQY8ZaOjIgqxF+qii3b5911HyBGzfYkjQpa3EWsH+kj8gks675D73vzTp4XIuEQqtTg4h+7pJh0sHbuw==}
     engines: {node: '>=12.0.0'}
 
-  date-chinese@2.2.0:
-    resolution: {integrity: sha512-P8F1dvF6p1jCAl6JcErKFEMi9elaMmxs2LHySO2kYi2i4OoqpRg23L8vEjxRl6Mbx/UKq29vIElJ/UCBfzEJqA==}
-    engines: {node: '>=12.0.0'}
+  date-chinese@2.2.2:
+    resolution: {integrity: sha512-weMcNWm+v01WBAh3J9CZiqe79890+Yf2m0EYAmvThl0scxsZwhLB2dlD6+Ql2L6BY4wBfAxPpa+FtJYbYD5jeg==}
+    engines: {node: '>=22.0.0'}
 
   date-easter@1.1.0:
     resolution: {integrity: sha512-uy13sHOXDrw9ewFdBhHWdLOcDOE3Hk08Bn5DrVYGdcCPy524D86BaaDtKKlpW7IqfI5btOzsTYxnCq+eZQe+Gg==}
@@ -2066,13 +2066,13 @@ packages:
   date-fns@4.4.0:
     resolution: {integrity: sha512-+1UMbeh68lH1SegH83CGWwpb6OHHbpSgr3+s5Eww5M4CAgswBpoWS0AjTOfEJ33HiYKz1hdj/KTFprzXHmq/6w==}
 
-  date-holidays-parser@3.7.0:
-    resolution: {integrity: sha512-41qmuFwuiOE7qwIQCbmF+/WyHc7+eeBWje/3yMiT8pGdSXs+RpXAfY1i6ZD+/6x4ZJPiorwd8V2B4jbjQL09iw==}
-    engines: {node: '>=12.0.0'}
+  date-holidays-parser@4.0.1:
+    resolution: {integrity: sha512-QPjNdz9ScrHVgeyfGEhYTRqy1QZ41+8yGjKM7zmrum0hO8THSSaXNCmSZig4+7FLaMpMHrBD6yfEvwZloJ69iA==}
+    engines: {node: '>=22.0.0'}
 
-  date-holidays@3.40.1:
-    resolution: {integrity: sha512-UJHLT4/LgTXdGpdiR41cV9o2m4Ebu8Phu9gFDJOw3Ob0vVWdRHDL+dsG+OJssgs76cFSJdHxn8FRkdf7OjJfXQ==}
-    engines: {node: '>=12.0.0'}
+  date-holidays@4.0.1:
+    resolution: {integrity: sha512-rGWeI7A6CdWvQIUIcTMlCCrbYdKs9ptsKmdoSJVsQa6tsX6MBYft4yajdLvLGfVb2vm79iuhFu2uqjC0cC5NGQ==}
+    engines: {node: '>=26.0.0'}
     hasBin: true
 
   debug@3.2.7:
@@ -3185,10 +3185,6 @@ packages:
   prelude-ls@1.2.1:
     resolution: {integrity: sha512-vkcDPrRZo1QZLbn5RLGPpg/WmIQ65qoWWhcGKf/b5eplkkarX0m9z8ppCat4mlOqUsWpyNuYgO3VRyrYHSzX5g==}
     engines: {node: '>= 0.8.0'}
-
-  prepin@1.0.3:
-    resolution: {integrity: sha512-0XL2hreherEEvUy0fiaGEfN/ioXFV+JpImqIzQjxk6iBg4jQ2ARKqvC4+BmRD8w/pnpD+lbxvh0Ub+z7yBEjvA==}
-    hasBin: true
 
   pretty-format@3.8.0:
     resolution: {integrity: sha512-WuxUnVtlWL1OfZFQFuqvnvs6MiAGk9UNsBostyBOB0Is9wb5uRESevA6rnl/rkksXaGX3GzZhPup5d6Vp1nFew==}
@@ -5266,7 +5262,7 @@ snapshots:
       keyv: 5.6.0
       qified: 0.10.1
 
-  caldate@2.1.0:
+  caldate@3.0.0:
     dependencies:
       moment-timezone: 0.6.6
 
@@ -5387,7 +5383,7 @@ snapshots:
 
   date-bengali-revised@2.1.0: {}
 
-  date-chinese@2.2.0:
+  date-chinese@2.2.2:
     dependencies:
       astronomia: 4.3.0
 
@@ -5395,24 +5391,24 @@ snapshots:
 
   date-fns@4.4.0: {}
 
-  date-holidays-parser@3.7.0:
+  date-holidays-parser@4.0.1:
     dependencies:
       '@hnw/date-tibetan': 1.0.2
       astronomia: 4.3.0
-      caldate: 2.1.0
+      caldate: 3.0.0
       date-bengali-revised: 2.1.0
-      date-chinese: 2.2.0
+      date-chinese: 2.2.2
       date-easter: 1.1.0
       deepmerge: 4.3.1
       jalaali-js: 2.0.1
       moment-timezone: 0.6.6
 
-  date-holidays@3.40.1:
+  date-holidays@4.0.1:
     dependencies:
-      date-holidays-parser: 3.7.0
+      caldate: 3.0.0
+      date-holidays-parser: 4.0.1
       js-yaml: 5.5.0
       lodash: 4.18.1
-      prepin: 1.0.3
 
   debug@3.2.7:
     dependencies:
@@ -6640,8 +6636,6 @@ snapshots:
       preact-render-to-string: 5.2.6(preact@10.29.8)
 
   prelude-ls@1.2.1: {}
-
-  prepin@1.0.3: {}
 
   pretty-format@3.8.0: {}
 
