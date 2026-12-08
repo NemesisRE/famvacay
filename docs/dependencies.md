@@ -27,6 +27,7 @@ To keep packages up to date and reduce manual maintenance overhead, FamVacay use
    - Vulnerability and CVE alerts trigger immediate pull requests without rate limits (`schedule: ["at any time"]`).
    - Tagged with `security` and `high-priority` labels.
    - This only works for dependencies Renovate extracts, i.e. the ones in `package.json`. Renovate cannot patch `pnpm-lock.yaml` for indirect dependencies (its locked-dependency update is not implemented for pnpm), so a GitHub alert on a transitive package never gets a Renovate PR. Fix those with an entry under `overrides` in `pnpm-workspace.yaml`, scoped to the vulnerable range, and remove it once the parent depends on a fixed version.
+   - Renovate ignores these overrides (`matchDepTypes: ["pnpm-workspace.overrides"]` is disabled): it would otherwise propose a major bump of the override range.
 
 3. **Rate Limits & Schedules**:
    - New pull requests for routine updates are opened every day before 06:00 UTC (`before 6am`); major updates only on Mondays (`before 6am on Monday`).

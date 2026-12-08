@@ -79,6 +79,11 @@
       "allowedVersions": "<7.0.0"
     },
     {
+      "description": "The overrides in pnpm-workspace.yaml pin fixed versions of transitive packages (security alerts) and are scoped to a vulnerable range: a bump to the next major would only widen them. They are removed by hand once the parent catches up: see docs/dependencies.md.",
+      "matchDepTypes": ["pnpm-workspace.overrides"],
+      "enabled": false
+    },
+    {
       "description": "PostgreSQL major version upgrades require manual data migration (pg_dumpall / pg_upgrade) and must not be proposed as routine automated container updates.",
       "matchPackageNames": ["postgres", "library/postgres"],
       "matchUpdateTypes": ["major"],
