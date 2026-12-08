@@ -4,6 +4,15 @@ allowBuilds:
   esbuild: true
   prisma: true
   unrs-resolver: true
+# Transitive fixes for GitHub security alerts. Renovate cannot patch
+# pnpm-lock.yaml for indirect dependencies, so these are pinned by hand.
+# Drop an entry once its parent (prisma, eslint tooling) requires the fixed version itself.
+overrides:
+  cross-spawn@>=7.0.0 <7.1.1: ^7.1.1
+  effect@<3.22.1: ^3.22.1
+  # Scoped to >=7: minimatch 3 (CommonJS default export) is still used by eslint plugins and is not affected.
+  minimatch@>=7.0.0 <11.0.10: ^11.0.10
+
 minimumReleaseAgeExclude:
   - '@next/env@16.4.3'
   - '@next/swc-darwin-arm64@16.4.3'
