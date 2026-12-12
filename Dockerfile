@@ -9,7 +9,7 @@
 # ------------------------------------------------------------------------------
 # Stage 1: Dependencies
 # ------------------------------------------------------------------------------
-FROM node:26-alpine@sha256:454d0b047f8c94058fee4e5c4c05c6ff84eb61989321c334cbb6f343f295a9eb AS deps
+FROM node:26-alpine@sha256:86e5f875d14818ce8131f24a3e8936c20694140045b8f03b645e60534852424e AS deps
 WORKDIR /app
 
 RUN apk add --no-cache libc6-compat openssl
@@ -27,7 +27,7 @@ RUN pnpm install --frozen-lockfile --offline
 # ------------------------------------------------------------------------------
 # Stage 2: Builder
 # ------------------------------------------------------------------------------
-FROM node:26-alpine@sha256:454d0b047f8c94058fee4e5c4c05c6ff84eb61989321c334cbb6f343f295a9eb AS builder
+FROM node:26-alpine@sha256:86e5f875d14818ce8131f24a3e8936c20694140045b8f03b645e60534852424e AS builder
 WORKDIR /app
 
 RUN apk add --no-cache openssl libc6-compat
@@ -50,7 +50,7 @@ RUN pnpm run build
 # ------------------------------------------------------------------------------
 # Stage 3: Migrator (Dedicated one-shot container for database migrations)
 # ------------------------------------------------------------------------------
-FROM node:26-alpine@sha256:454d0b047f8c94058fee4e5c4c05c6ff84eb61989321c334cbb6f343f295a9eb AS migrator
+FROM node:26-alpine@sha256:86e5f875d14818ce8131f24a3e8936c20694140045b8f03b645e60534852424e AS migrator
 WORKDIR /app
 # Links the published image to the repository on ghcr.io (description, permissions)
 LABEL org.opencontainers.image.source="https://github.com/NemesisRE/famvacay"       org.opencontainers.image.description="FamVacay database migrations (prisma migrate deploy)"       org.opencontainers.image.licenses="AGPL-3.0"
@@ -83,7 +83,7 @@ CMD ["migrate", "deploy"]
 # ------------------------------------------------------------------------------
 # Stage 4: Runner (Target size < 150MB, read-only root compatible)
 # ------------------------------------------------------------------------------
-FROM node:26-alpine@sha256:454d0b047f8c94058fee4e5c4c05c6ff84eb61989321c334cbb6f343f295a9eb AS runner
+FROM node:26-alpine@sha256:86e5f875d14818ce8131f24a3e8936c20694140045b8f03b645e60534852424e AS runner
 WORKDIR /app
 LABEL org.opencontainers.image.source="https://github.com/NemesisRE/famvacay"       org.opencontainers.image.description="FamVacay - family vacation optimizer"       org.opencontainers.image.licenses="AGPL-3.0"
 
