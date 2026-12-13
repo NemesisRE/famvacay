@@ -18,6 +18,12 @@ test.describe('Mobile Viewport & UI Responsiveness', () => {
       consoleErrors.push(err.message);
     });
 
+    // The default travel period starts 14 days from today and the holiday toggles only list the
+    // holidays inside it. Mid-December to mid-January that window holds no multi-day holiday in
+    // the default region (DE-BW), so the toggle buttons below stay hidden and the test failed on
+    // the calendar alone. A fixed browser date whose window contains Easter keeps it deterministic.
+    await page.clock.setFixedTime(new Date('2027-03-12T10:00:00'));
+
     await page.addInitScript(() => {
       localStorage.clear();
       sessionStorage.clear();
