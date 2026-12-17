@@ -68,6 +68,12 @@
       "minimumReleaseAge": null
     },
     {
+      "description": "Same registry limitation as the Playwright image: ghcr.io has no release timestamps (Renovate only reads them from Docker Hub), so with internalChecksFilter strict the age check never passed and Umami updates were silently held back. The digest pin stays.",
+      "matchDatasources": ["docker"],
+      "matchPackageNames": ["ghcr.io/umami-software/umami"],
+      "minimumReleaseAge": null
+    },
+    {
       "description": "Isolated review for major updates",
       "matchUpdateTypes": ["major"],
       "schedule": ["before 6am on Monday"],
