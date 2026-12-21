@@ -60,7 +60,8 @@ categories:
   - type: 'version-resolver'
     semver-increment: 'patch'
 
-change-template: '- $TITLE (#$NUMBER) $AUTHORS'
+# v8 removed $TITLE/$NUMBER/$AUTHORS; $CHANGE_REFERENCE renders #<number> for pull requests
+change-template: '- $CHANGE_TITLE ($CHANGE_REFERENCE) $CHANGE_AUTHORS'
 # Escape Markdown characters and prevent accidental @mentions in PR titles
 change-title-escapes: '\<*_&@'
 no-changes-template: '- No changes'
