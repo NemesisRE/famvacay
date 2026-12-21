@@ -192,7 +192,7 @@ importers:
     dependencies:
       '@auth/prisma-adapter':
         specifier: ^2.11.3
-        version: 2.11.3(@prisma/client@7.10.1(prisma@7.10.1(@types/node@26.6.12)(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(magicast@0.5.5)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@6.0.3))(typescript@6.0.3))(@simplewebauthn/browser@14.2.0)(@simplewebauthn/server@14.2.1)(nodemailer@10.6.7)
+        version: 2.11.3(@prisma/client@7.10.1(prisma@7.10.1(@types/node@26.6.12)(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(magicast@0.5.5)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@6.0.3))(typescript@6.0.3))(@simplewebauthn/browser@14.2.0)(@simplewebauthn/server@14.2.1)(nodemailer@10.6.8)
       '@floating-ui/react':
         specifier: ^0.27.20
         version: 0.27.20(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -243,10 +243,10 @@ importers:
         version: 16.5.3(@babel/core@7.29.7)(@playwright/test@1.66.1)(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       next-auth:
         specifier: ^4.24.15
-        version: 4.24.15(next@16.5.3(@babel/core@7.29.7)(@playwright/test@1.66.1)(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(nodemailer@10.6.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        version: 4.24.15(next@16.5.3(@babel/core@7.29.7)(@playwright/test@1.66.1)(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(nodemailer@10.6.8)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       nodemailer:
         specifier: ^10.3.1
-        version: 10.6.7
+        version: 10.6.8
       react:
         specifier: ^19.3.1
         version: 19.3.1
@@ -2968,8 +2968,8 @@ packages:
     resolution: {integrity: sha512-OmO8+GM1JUZqXET720VrJCwkjUCXmCMQm0Z3UDDRbfNLHS4NEAvY60j5jiFv0tkKw2PNNlqOLhahVmwJIOLDIQ==}
     engines: {node: '>=18'}
 
-  nodemailer@10.6.7:
-    resolution: {integrity: sha512-oM3qCUHeOdWD7Y88IymeI/zl33dbg585hKl49e1inGhb5Z9fSOGSdrXXTCkbw6389t6Dhwf369nyF1z2tGnvLQ==}
+  nodemailer@10.6.8:
+    resolution: {integrity: sha512-Z4WeCSM29G73P3h4ootS2M78AmFIqj5Th4mPT4oiJCZQr+UARQjS41qrqVGvdnt6roD341TXliqT0tuqD1Gg1A==}
     engines: {node: '>=20.0.0'}
 
   oauth4webapi@3.8.8:
@@ -3728,7 +3728,7 @@ snapshots:
 
   '@alloc/quick-lru@5.3.0': {}
 
-  '@auth/core@0.41.3(@simplewebauthn/browser@14.2.0)(@simplewebauthn/server@14.2.1)(nodemailer@10.6.7)':
+  '@auth/core@0.41.3(@simplewebauthn/browser@14.2.0)(@simplewebauthn/server@14.2.1)(nodemailer@10.6.8)':
     dependencies:
       '@panva/hkdf': 1.2.1
       jose: 6.2.13
@@ -3738,11 +3738,11 @@ snapshots:
     optionalDependencies:
       '@simplewebauthn/browser': 14.2.0
       '@simplewebauthn/server': 14.2.1
-      nodemailer: 10.6.7
+      nodemailer: 10.6.8
 
-  '@auth/prisma-adapter@2.11.3(@prisma/client@7.10.1(prisma@7.10.1(@types/node@26.6.12)(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(magicast@0.5.5)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@6.0.3))(typescript@6.0.3))(@simplewebauthn/browser@14.2.0)(@simplewebauthn/server@14.2.1)(nodemailer@10.6.7)':
+  '@auth/prisma-adapter@2.11.3(@prisma/client@7.10.1(prisma@7.10.1(@types/node@26.6.12)(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(magicast@0.5.5)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@6.0.3))(typescript@6.0.3))(@simplewebauthn/browser@14.2.0)(@simplewebauthn/server@14.2.1)(nodemailer@10.6.8)':
     dependencies:
-      '@auth/core': 0.41.3(@simplewebauthn/browser@14.2.0)(@simplewebauthn/server@14.2.1)(nodemailer@10.6.7)
+      '@auth/core': 0.41.3(@simplewebauthn/browser@14.2.0)(@simplewebauthn/server@14.2.1)(nodemailer@10.6.8)
       '@prisma/client': 7.10.1(prisma@7.10.1(@types/node@26.6.12)(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(magicast@0.5.5)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@6.0.3))(typescript@6.0.3)
     transitivePeerDependencies:
       - '@simplewebauthn/browser'
@@ -6365,7 +6365,7 @@ snapshots:
 
   natural-compare@1.4.0: {}
 
-  next-auth@4.24.15(next@16.5.3(@babel/core@7.29.7)(@playwright/test@1.66.1)(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(nodemailer@10.6.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1):
+  next-auth@4.24.15(next@16.5.3(@babel/core@7.29.7)(@playwright/test@1.66.1)(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(nodemailer@10.6.8)(react-dom@19.3.1(react@19.3.1))(react@19.3.1):
     dependencies:
       '@babel/runtime': 7.29.10
       '@panva/hkdf': 1.2.1
@@ -6380,7 +6380,7 @@ snapshots:
       react-dom: 19.3.1(react@19.3.1)
       uuid: 11.1.1
     optionalDependencies:
-      nodemailer: 10.6.7
+      nodemailer: 10.6.8
 
   next@16.5.3(@babel/core@7.29.7)(@playwright/test@1.66.1)(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1):
     dependencies:
@@ -6419,7 +6419,7 @@ snapshots:
 
   node-releases@2.0.60: {}
 
-  nodemailer@10.6.7: {}
+  nodemailer@10.6.8: {}
 
   oauth4webapi@3.8.8: {}
 
