@@ -165,6 +165,10 @@ jobs:
       - name: Apply Database Migrations
         run: pnpm exec prisma migrate deploy
 
+      - name: Check Migrations Match The Schema
+        # Fails when schema.prisma changed without a migration
+        run: pnpm exec prisma migrate diff --from-config-datasource --to-schema prisma/schema.prisma --exit-code
+
       - name: Generate Auth Secret
         # A fresh random secret per run; the production build rejects a missing or short one
         run: echo "NEXTAUTH_SECRET=$(node -e "console.log(require('crypto').randomBytes(32).toString('base64'))")" >> "$GITHUB_ENV"

@@ -103,6 +103,15 @@ to 17 or 18 requires a planned maintenance window with a full logical backup (`p
 recreation, and restore (`psql`). Automated major version updates are therefore suppressed in
 `renovate.json` (`matchUpdateTypes: ["major"], enabled: false`).
 
+### Prisma 8
+
+Held at `<8.0.0` in `renovate.json`. Prisma 8 replaces the generated client, and
+`@auth/prisma-adapter` (2.11.3) still needs the Prisma 7 `PrismaClient`. Prisma 7
+gets bug and security fixes until 22 June 2028
+([support policy](https://www.prisma.io/docs/orm/versioning-and-support)).
+Re-attempt once Auth.js ships an adapter for Prisma 8; mind that Prisma 8 returns
+`@db.Date` values as strings and writes a `Date` by the server's local time zone.
+
 ### Prisma 7 (done)
 
 Upgraded to Prisma 7 once the end-to-end check this needed was possible: the
